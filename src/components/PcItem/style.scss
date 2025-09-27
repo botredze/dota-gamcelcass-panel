@@ -1,0 +1,24 @@
+.pcItem {
+  width: 120px;
+  height: 80px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 5px;
+  border: solid 1px rgba(122, 122, 122, 0.521);
+
+  p {
+    font-size: 32px;
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+  }
+
+  .timeLeft {
+    margin: 0;
+    font-size: 18px;
+    color: #2c2c2cc7;
+  }
+}

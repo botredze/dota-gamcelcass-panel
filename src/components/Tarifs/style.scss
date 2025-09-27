@@ -1,0 +1,36 @@
+.tarifs-container {
+  padding: 10px;
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tarifs-table {
+  width: 1410px;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.tarifs-table th,
+.tarifs-table td {
+  border: 1px solid #f8f8f8af;
+  text-align: center;
+  color: white;
+}
+
+.tarifs-table p {
+  font-size: 52px;
+  font-weight: 600;
+  margin: 0;
+  padding: 5px;
+}
+
+.tarifName {
+  text-align: start !important;
+  padding: 5px 10px !important;
+  width: 22%;
+}

@@ -1,0 +1,36 @@
+.bonus-container {
+  padding: 10px;
+  position: absolute;
+  right: 600px;
+  bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bonus-table {
+  width: 800px;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.bonus-table th,
+.bonus-table td {
+  border: 1px solid #f8f8f8af;
+  text-align: center;
+  color: white;
+}
+
+.bonus-table p {
+  font-size: 72px;
+  font-weight: 600;
+  margin: 0;
+  padding: 5px;
+}
+
+.tarifName {
+  text-align: start !important;
+  padding: 5px 10px !important;
+  width: 22%;
+}

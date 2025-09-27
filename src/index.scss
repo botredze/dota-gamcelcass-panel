@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: linear-gradient(135deg, #640303, #140553f5);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.App {
+  position: relative;
+
+  .logos {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 50px;
+    right: 100px;
+    gap: 20px;
+    align-items: center;
+
+    img {
+      width: 320px;
+    }
+
+    .nitroLogo {
+      width: 380px !important;
+      transform: scale(1.9);
+    }
+  }
+}
+
+h2 {
+  margin: 0 auto;
+  font-size: 64px;
+  color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+}

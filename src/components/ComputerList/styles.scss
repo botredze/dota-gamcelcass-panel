@@ -1,0 +1,115 @@
+.mainContainer {
+  width: 96vw;
+  height: 96vh;
+  position: relative;
+  padding-top: 40px;
+  margin: 0 auto;
+}
+
+.standartZal {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  padding: 5px;
+  justify-content: center;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.standartGroup {
+  display: flex;
+  flex-direction: row;
+  gap: 65px;
+  align-self: flex-end;
+  padding: 10px;
+}
+
+.comfortZalTitleContinaer {
+  border: 1px solid #ccc;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-self: flex-end;
+}
+
+.comfortGroup {
+  display: flex;
+  flex-direction: row;
+  gap: 65px;
+  align-self: flex-end;
+}
+
+.vipGroup {
+  display: flex;
+  gap: 65px;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.vipZalTitleContinaer {
+  display: flex;
+  border: 1px solid #ccc;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eliteZal {
+  display: flex;
+  flex-direction: row;
+  gap: 150px;
+  border: 1px solid #ccc;
+  padding: 10px;
+
+  .proGroup {
+    display: flex;
+    gap: 90px;
+    flex-direction: column;
+  }
+
+  .proPlusElite {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .proGroupMain {
+    display: flex;
+    gap: 180px;
+    flex-direction: column;
+  }
+
+  .proZalTitleContinaer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .eliteGroup {
+    display: flex;
+    gap: 65px;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+}
+
+.vipAndELite {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  position: absolute;
+  left: 1px;
+  bottom: 40px;
+}
